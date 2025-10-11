@@ -2,7 +2,7 @@
 
 This repository is an official implementation of the paper "Pure-Pass: Fine-Grained, Adaptive Masking for Dynamic Token-Mixing Routing in Lightweight Image Super-Resolution".
 
-
+[ArXiv] https://arxiv.org/pdf/2510.01997 
 
 ## Environment
 - Python 3.9
@@ -100,3 +100,19 @@ python basicsr/test.py -opt options/test/402_CAMixer_ATD_light_8_SRx3_finetune.y
 python basicsr/test.py -opt options/test/403_CAMixer_ATD_light_8_SRx4_finetune.yml
 ```
 
+## Citation
+
+```
+@misc{wu2025purepassfinegrainedadaptivemasking,
+      title={Pure-Pass: Fine-Grained, Adaptive Masking for Dynamic Token-Mixing Routing in Lightweight Image Super-Resolution}, 
+      author={Junyu Wu and Jie Tang and Jie Liu and Gangshan Wu},
+      year={2025},
+      eprint={2510.01997},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2510.01997}, 
+}
+```
+
+## Acknowledgements
+This code is built on [BasicSR](https://github.com/XPixelGroup/BasicSR).
