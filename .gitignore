@@ -1,0 +1,14 @@
+.DS_Store
+
+*.png
+
+__pycache__/
+
+*.pth
+*.log
+*.state
+
+
+/tb_logger/
+/experiments/
+
